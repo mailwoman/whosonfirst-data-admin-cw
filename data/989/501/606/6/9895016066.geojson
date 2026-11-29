@@ -9,6 +9,18 @@
     "geom:bbox":"-69.01547,12.18345,-69.01547,12.18345",
     "geom:latitude":12.18345,
     "geom:longitude":-69.01547,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Bullenbaai",
+    "gn:country_code":"CW",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3513853,
+    "gn:latitude":12.18345,
+    "gn:longitude":-69.01547,
+    "gn:modification_date":"2015-01-20",
+    "gn:name":"Bullenbaai",
+    "gn:timezone":"America/Curacao",
     "iso:country":"CW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670465 (Curacao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3513853: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3513853"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016066,
-    "wof:lastmodified":1795735245,
+    "wof:lastmodified":1795932434,
     "wof:name":"Bullenbaai",
     "wof:parent_id":85670465,
     "wof:placetype":"locality",

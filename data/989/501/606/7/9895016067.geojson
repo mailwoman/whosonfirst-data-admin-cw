@@ -9,7 +9,18 @@
     "geom:bbox":"-68.83092,12.09257,-68.83092,12.09257",
     "geom:latitude":12.09257,
     "geom:longitude":-68.83092,
+    "gn:asciiname":"Bandariba",
+    "gn:country_code":"CW",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308487,
+    "gn:latitude":12.09257,
+    "gn:longitude":-68.83092,
+    "gn:modification_date":"2025-05-06",
+    "gn:name":"Bandariba",
     "gn:population":20838,
+    "gn:timezone":"America/Curacao",
     "iso:country":"CW",
     "mailwoman:sources":[
         {
@@ -30,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670465 (Curacao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308487"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +70,7 @@
         }
     ],
     "wof:id":9895016067,
-    "wof:lastmodified":1795735245,
+    "wof:lastmodified":1795932434,
     "wof:name":"Bandariba",
     "wof:parent_id":85670465,
     "wof:placetype":"locality",

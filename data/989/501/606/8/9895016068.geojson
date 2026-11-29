@@ -9,7 +9,18 @@
     "geom:bbox":"-69.06533,12.27177,-69.06533,12.27177",
     "geom:latitude":12.27177,
     "geom:longitude":-69.06533,
+    "gn:asciiname":"Bandabou",
+    "gn:country_code":"CW",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308488,
+    "gn:latitude":12.27177,
+    "gn:longitude":-69.06533,
+    "gn:modification_date":"2025-05-06",
+    "gn:name":"Bandabou",
     "gn:population":13125,
+    "gn:timezone":"America/Curacao",
     "iso:country":"CW",
     "mailwoman:sources":[
         {
@@ -30,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670465 (Curacao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308488: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308488"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +70,7 @@
         }
     ],
     "wof:id":9895016068,
-    "wof:lastmodified":1795735245,
+    "wof:lastmodified":1795932434,
     "wof:name":"Bandabou",
     "wof:parent_id":85670465,
     "wof:placetype":"locality",
